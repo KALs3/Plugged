@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.plugged" path="/org/gnome/shell/extensions/plugged/">
+    <key name="show-audio-switcher" type="as">
+      <default><![CDATA[['<Super><Shift>a']]]></default>
+      <summary>Toggle audio switcher popup</summary>
+      <description>Shortcut to open or close the audio device switcher popup</description>
+    </key>
+  </schema>
+</schemalist>

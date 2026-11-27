@@ -1,0 +1,63 @@
+.audio-popup-container {
+    background-color: rgba(30, 30, 30, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 16px;
+    min-width: 280px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+.audio-popup-header {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.audio-popup-button {
+    padding: 10px 14px;
+    margin: 4px 0;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #eeeeee;
+    transition-duration: 150ms;
+}
+
+.audio-popup-button-active {
+    background-color: rgba(53, 132, 228, 0.35);
+    border: 1px solid #3584e4;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.audio-popup-button:hover,
+.audio-popup-button:focus {
+    background-color: #3584e4;
+    color: #ffffff;
+}
+
+.audio-popup-device-box {
+    spacing: 12px;
+}
+
+.audio-popup-device-icon {
+    icon-size: 18px;
+}
+
+.audio-popup-device-label {
+    font-size: 1em;
+}
+
+.audio-popup-dismiss-button {
+    margin-top: 8px;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+}
+
+.audio-popup-dismiss-button:hover,
+.audio-popup-dismiss-button:focus {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}

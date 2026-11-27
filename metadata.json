@@ -1,0 +1,16 @@
+{
+  "name": "Plugged",
+  "description": "Automatically prompts you to choose an audio output device when headphones, Bluetooth, or USB audio is connected, with a 15-second auto-dismiss window and customizable hotkey.",
+  "uuid": "Plugged@KAl",
+  "url": "https://github.com/KALs3/Plugged",
+  "settings-schema": "org.gnome.shell.extensions.plugged",
+  "version": 1,
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ]
+}
